@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0485-max-consecutive-ones](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [1470-shuffle-the-array](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 ## Math
 |  |
 | ------- |
