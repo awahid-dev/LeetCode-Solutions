@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0485-max-consecutive-ones](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
+| [1929-concatenation-of-array](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 ## Math
 |  |
 | ------- |
@@ -35,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0175-combine-two-tables) |
 | [0182-duplicate-emails](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0182-duplicate-emails) |
 | [0584-find-customer-referee](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/0584-find-customer-referee) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/awahid-dev/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
